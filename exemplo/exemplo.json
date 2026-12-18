@@ -1,0 +1,68 @@
+{
+  "experiment": "Acid titration practice",
+  "items": [
+    {
+      "name": "Safety goggles worn",
+      "category": "ppe",
+      "critical": true,
+      "done": true
+    },
+    {
+      "name": "Lab coat buttoned",
+      "category": "ppe",
+      "critical": true,
+      "done": true
+    },
+    {
+      "name": "Fume hood airflow checked",
+      "category": "ventilation",
+      "critical": true,
+      "done": true
+    },
+    {
+      "name": "Waste container labeled",
+      "category": "waste",
+      "critical": true,
+      "done": false
+    },
+    {
+      "name": "Eyewash station located",
+      "category": "emergency",
+      "critical": true,
+      "done": true
+    },
+    {
+      "name": "Bench cleared",
+      "category": "housekeeping",
+      "critical": false,
+      "done": true
+    },
+    {
+      "name": "Reagent SDS read",
+      "category": "documentation",
+      "critical": false,
+      "done": false
+    },
+    {
+      "name": "Gloves matched to reagent",
+      "category": "ppe",
+      "critical": true,
+      "done": true
+    }
+  ],
+  "hazard": {
+    "health": 2,
+    "fire": 1,
+    "reactivity": 1,
+    "special": "OX"
+  },
+  "ppeRequired": [
+    "goggles",
+    "coat",
+    "gloves"
+  ],
+  "ppeWorn": [
+    "goggles",
+    "coat"
+  ]
+}
